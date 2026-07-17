@@ -257,6 +257,6 @@ Supply-Chain-Analysis/
 
 
 
-![Dashboard Preview]([https://github.com/OM-MISHRA1012/HR-Analytics-Dashboard/blob/main/HR%20Analytics%20Dashboard.png](https://github.com/OM-MISHRA1012/Supply-Chain-Analysis_PowerBI/blob/main/Supply%20Chain%20Analysis%20Dashboard.png))
+![Dashboard Preview](https://github.com/OM-MISHRA1012/Supply-Chain-Analysis_PowerBI/blob/main/Supply%20Chain%20Analysis%20Dashboard.png)
 
 ---
